@@ -1,0 +1,3 @@
+lang,zotero_tag_error,remote_zotero_bar,transfer_bar,transfer_warning
+CN,tag必须为str或tuple,获取远程附件列表中...,传输中…,无法传输{tag}中的{path}
+EN,tag must be str or tuple,Fetching remote attachments list…,Transferring…,Failed to transfer {path} in {tag}
